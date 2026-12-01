@@ -1,5 +1,7 @@
 import { KyneticLogo } from "@/components/kynetic-logo"
+import Link from "next/link"
 import { ArrowUpRight, Mail, MessageCircle } from "lucide-react"
+import { legalLinks } from "@/lib/legal-info"
 
 const contacts = [
   {
@@ -73,6 +75,19 @@ export function ContactFooter() {
             {"© 2026 Kynetic Solutions · kynetic-solutions.ovh"}
           </p>
           <p>Tarifs indicatifs hors taxes, exprimés en euros (€).</p>
+        </div>
+        <div className="container-wide pb-6 text-sm text-white/70">
+          <nav aria-label="Informations légales">
+            <ul className="flex flex-wrap gap-x-6 gap-y-2">
+              {legalLinks.map((l) => (
+                <li key={l.href}>
+                  <Link href={l.href} className="transition-colors hover:text-white">
+                    {l.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
         </div>
       </div>
     </footer>
