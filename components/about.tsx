@@ -25,9 +25,9 @@ const values = [
 ]
 
 const stats = [
-  { value: "8", label: "domaines d’expertise" },
-  { value: "53", label: "services détaillés" },
-  { value: "4", label: "réalisations présentées" },
+  { value: "9", label: "domaines d’expertise" },
+  { value: "48", label: "services détaillés" },
+  { value: "5", label: "réalisations présentées" },
 ]
 
 export function About() {

@@ -13,7 +13,7 @@ export default function PortfolioPage() {
       title="Portfolio"
       hero={{
         heading: "Du travail concret, qui tourne pendant que vous faites autre chose.",
-        description: "Relances, sauvegardes, prospection : voici ce que chaque système fait pour vous.",
+        description: "Relances, sauvegardes, prospection, prévisions : voici ce que chaque système fait pour vous.",
         stats: [
           { value: "4", label: "niveaux de relance des impayés" },
           { value: "30 jours", label: "avant la purge des sauvegardes" },

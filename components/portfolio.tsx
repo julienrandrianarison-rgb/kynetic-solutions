@@ -23,6 +23,12 @@ const projects = [
     text: "Des messages adaptés au métier, envoyés aux heures ouvrées, avec désabonnement simple. Dès qu’un prospect répond, un commercial prend le relais.",
     tags: ["n8n", "LLM", "SMTP", "Webhook", "CRM"],
   },
+  {
+    sector: "ERP et prévisions",
+    title: "Vos achats s’appuient sur la demande à venir",
+    text: "Un modèle de prévision branché sur l’ERP alimente un tableau de bord partagé avec les équipes achats. Tout le monde décide à partir des mêmes chiffres.",
+    tags: ["ERP", "Data", "Machine learning", "BI"],
+  },
 ]
 
 export function Portfolio() {
@@ -30,7 +36,7 @@ export function Portfolio() {
     <section id="portfolio" aria-labelledby="portfolio-title" className="py-24">
       <div className="container-wide">
         <h2 id="portfolio-title" className="text-balance font-serif text-4xl leading-[1.05] sm:text-6xl">
-          Quatre problèmes, quatre systèmes
+          Cinq problèmes, cinq systèmes
         </h2>
         <ul className="mt-14 grid gap-12 lg:grid-cols-2">
           {projects.map((project) => (
