@@ -4,7 +4,7 @@ import { Portfolio } from "@/components/portfolio"
 
 export const metadata: Metadata = {
   title: "Portfolio | Kynetic Solutions",
-  description: "Découvrez des projets IA livrés par Kynetic Solutions : agents conversationnels, IA documentaire, data et prévision.",
+  description: "Relances de factures, sauvegardes Odoo, prospection B2B : les réalisations de Kynetic Solutions.",
 }
 
 export default function PortfolioPage() {
@@ -12,21 +12,12 @@ export default function PortfolioPage() {
     <PageShell
       title="Portfolio"
       hero={{
-        eyebrow: "Nos réalisations",
-        heading: (
-          <>
-            {"Des projets IA "}
-            <span className="text-gradient italic">livrés</span>
-            {" en production."}
-          </>
-        ),
-        description:
-          "Agents conversationnels, IA documentaire, data et prévision : découvrez comment nous transformons des cas d'usage concrets en résultats mesurables.",
-        image: "/images/portfolio-data.png",
+        heading: "Du travail concret, qui tourne pendant que vous faites autre chose.",
+        description: "Relances, sauvegardes, prospection : voici ce que chaque système fait pour vous.",
         stats: [
-          { value: "40+", label: "projets livrés" },
-          { value: "12", label: "secteurs accompagnés" },
-          { value: "-60 %", label: "de temps de traitement en moyenne" },
+          { value: "4", label: "niveaux de relance des impayés" },
+          { value: "30 jours", label: "avant la purge des sauvegardes" },
+          { value: "1 réponse", label: "suffit à arrêter les messages" },
         ],
       }}
     >

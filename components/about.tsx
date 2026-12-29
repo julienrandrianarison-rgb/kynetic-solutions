@@ -25,9 +25,9 @@ const values = [
 ]
 
 const stats = [
-  { value: "40+", label: "projets IA livrés" },
-  { value: "95 %", label: "de clients satisfaits" },
-  { value: "100 %", label: "hébergement européen" },
+  { value: "8", label: "domaines d’expertise" },
+  { value: "53", label: "services détaillés" },
+  { value: "4", label: "réalisations présentées" },
 ]
 
 export function About() {
@@ -35,12 +35,8 @@ export function About() {
     <section
       id="a-propos"
       aria-labelledby="a-propos-title"
-      className="relative isolate flex min-h-svh items-center overflow-hidden bg-[#0b0a1a] py-28 text-white"
+      className="relative isolate flex min-h-svh items-center overflow-hidden bg-[#0F1A2E] py-28 text-white"
     >
-      <div
-        aria-hidden="true"
-        className="absolute -right-40 top-0 -z-10 size-[36rem] rounded-full bg-violet-600/20 blur-[120px]"
-      />
 
       <div className="container-wide grid gap-16 lg:grid-cols-2 lg:items-center">
         <div className="relative">
@@ -52,7 +48,7 @@ export function About() {
               sizes="(min-width: 1024px) 45vw, 100vw"
               className="object-cover"
             />
-            <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-[#0b0a1a]/80 via-transparent" />
+            <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-[#0F1A2E]/80 via-transparent" />
           </div>
           <dl className="absolute inset-x-6 bottom-6 grid grid-cols-3 gap-2 rounded-2xl border border-white/15 bg-white/10 p-4 backdrop-blur-xl">
             {stats.map((stat) => (
@@ -65,12 +61,11 @@ export function About() {
         </div>
 
         <div>
-          <p className="text-sm font-medium uppercase tracking-[0.2em] text-violet-300">Qui sommes-nous</p>
           <h2
             id="a-propos-title"
             className="mt-4 text-balance font-serif text-5xl leading-[1.02] tracking-tight sm:text-6xl"
           >
-            Une ESN spécialisée qui rend l&apos;IA <span className="text-gradient italic">utile.</span>
+            Une ESN spécialisée qui rend l&apos;IA utile.
           </h2>
           <p className="mt-6 max-w-xl text-pretty text-lg leading-relaxed text-white/60">
             Kynetic Solutions accompagne les PME et ETI dans leur transformation par l&apos;intelligence
@@ -84,7 +79,7 @@ export function About() {
                 key={value.title}
                 className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 transition-colors hover:border-white/25 hover:bg-white/[0.06]"
               >
-                <span className="flex size-10 items-center justify-center rounded-xl bg-gradient-to-br from-blue-500 to-fuchsia-500">
+                <span className="flex size-10 items-center justify-center rounded-xl bg-[#1F33C7]">
                   <value.icon className="size-4" aria-hidden="true" />
                 </span>
                 <h3 className="mt-4 font-semibold">{value.title}</h3>

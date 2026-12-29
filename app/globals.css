@@ -5,9 +5,9 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
-  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
-  --font-serif: var(--font-instrument), ui-serif, Georgia, serif;
-  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-sans: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
   --color-ring: var(--ring);
   --color-input: var(--input);
   --color-border: var(--border);
@@ -37,49 +37,49 @@
 
 :root {
   color-scheme: light;
-  --background: oklch(0.985 0.005 280);
-  --foreground: oklch(0.2 0.03 275);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.2 0.03 275);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.2 0.03 275);
-  --primary: oklch(0.5 0.22 272);
-  --primary-foreground: oklch(0.985 0.005 280);
-  --secondary: oklch(0.955 0.02 280);
-  --secondary-foreground: oklch(0.35 0.12 275);
-  --muted: oklch(0.965 0.008 280);
-  --muted-foreground: oklch(0.5 0.03 275);
-  --accent: oklch(0.94 0.035 285);
-  --accent-foreground: oklch(0.35 0.15 280);
-  --highlight: oklch(0.58 0.24 300);
+  --background: #F3F5F4;
+  --foreground: #0F1A2E;
+  --card: #FFFFFF;
+  --card-foreground: #0F1A2E;
+  --popover: #FFFFFF;
+  --popover-foreground: #0F1A2E;
+  --primary: #1F33C7;
+  --primary-foreground: #FFFFFF;
+  --secondary: #E9EDEC;
+  --secondary-foreground: #0F1A2E;
+  --muted: #E9EDEC;
+  --muted-foreground: #4A5568;
+  --accent: #E3E7FA;
+  --accent-foreground: #1F33C7;
+  --highlight: #1F33C7;
   --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.91 0.015 280);
-  --input: oklch(0.91 0.015 280);
-  --ring: oklch(0.5 0.22 272);
-  --radius: 0.75rem;
+  --border: #C8CFD6;
+  --input: #C8CFD6;
+  --ring: #1F33C7;
+  --radius: 0.25rem;
 }
 
 .dark {
   color-scheme: dark;
-  --background: oklch(0.15 0.03 278);
-  --foreground: oklch(0.96 0.01 280);
-  --card: oklch(0.195 0.035 278);
-  --card-foreground: oklch(0.96 0.01 280);
-  --popover: oklch(0.195 0.035 278);
-  --popover-foreground: oklch(0.96 0.01 280);
-  --primary: oklch(0.72 0.16 275);
-  --primary-foreground: oklch(0.16 0.04 278);
-  --secondary: oklch(0.25 0.045 278);
-  --secondary-foreground: oklch(0.9 0.05 280);
-  --muted: oklch(0.23 0.035 278);
-  --muted-foreground: oklch(0.72 0.03 280);
-  --accent: oklch(0.28 0.06 282);
-  --accent-foreground: oklch(0.88 0.08 285);
-  --highlight: oklch(0.7 0.2 305);
+  --background: #0B1322;
+  --foreground: #F3F5F4;
+  --card: #121D31;
+  --card-foreground: #F3F5F4;
+  --popover: #121D31;
+  --popover-foreground: #F3F5F4;
+  --primary: #9DABFF;
+  --primary-foreground: #0B1322;
+  --secondary: #172238;
+  --secondary-foreground: #F3F5F4;
+  --muted: #172238;
+  --muted-foreground: #B3BDCC;
+  --accent: #1E2B47;
+  --accent-foreground: #DDE2FF;
+  --highlight: #9DABFF;
   --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 9%);
-  --input: oklch(1 0 0 / 14%);
-  --ring: oklch(0.72 0.16 275);
+  --border: #2B3954;
+  --input: #2B3954;
+  --ring: #9DABFF;
 }
 
 @utility container-wide {
@@ -90,36 +90,7 @@
 }
 
 @utility text-gradient {
-  background-image: linear-gradient(100deg, #60a5fa 0%, #a78bfa 45%, #e879f9 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
-@keyframes float-slow {
-  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
-  50% { transform: translate3d(0, -2%, 0) scale(1.04); }
-}
-
-@keyframes scroll-hint {
-  0% { transform: translateY(0); opacity: 0; }
-  30% { opacity: 1; }
-  100% { transform: translateY(14px); opacity: 0; }
-}
-
-@utility animate-float-slow {
-  animation: float-slow 18s ease-in-out infinite;
-}
-
-@utility animate-scroll-hint {
-  animation: scroll-hint 1.8s ease-in-out infinite;
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .animate-float-slow,
-  .animate-scroll-hint {
-    animation: none;
-  }
+  color: var(--primary);
 }
 
 @layer base {
@@ -129,6 +100,9 @@
   html {
     scroll-behavior: smooth;
     scroll-padding-top: 8.5rem;
+  }
+  .font-serif {
+    font-weight: 700;
   }
   body {
     @apply bg-background text-foreground font-sans;

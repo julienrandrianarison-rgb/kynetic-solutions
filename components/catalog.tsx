@@ -46,17 +46,15 @@ export function Catalog() {
       <div className="container-wide pb-16 pt-28">
         <div className="grid gap-8 lg:grid-cols-2 lg:items-end">
           <div>
-            <p className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Nos services</p>
             <h2
               id="services-title"
               className="mt-4 text-balance font-serif text-5xl leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl"
             >
-              Des offres claires, du conseil à la <span className="italic text-primary">production.</span>
+              Choisissez le problème à régler. Le prix est déjà indiqué.
             </h2>
           </div>
           <p className="max-w-xl text-pretty text-lg leading-relaxed text-muted-foreground lg:justify-self-end">
-            Recherchez un service ou filtrez par domaine. Chaque offre précise ses livrables, sa durée et un tarif
-            indicatif.
+            Pour chaque offre : ce que vous recevez, en combien de temps et à quel tarif indicatif. Cherchez ou filtrez par domaine.
           </p>
         </div>
       </div>

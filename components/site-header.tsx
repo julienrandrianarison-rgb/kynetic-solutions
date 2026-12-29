@@ -25,7 +25,7 @@ export function SiteHeader() {
   const solid = scrolled || menuOpen
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > (isHome ? window.innerHeight * 0.75 : 320))
+    const onScroll = () => setScrolled(window.scrollY > (isHome ? 320 : 320))
     onScroll()
     window.addEventListener("scroll", onScroll, { passive: true })
     return () => window.removeEventListener("scroll", onScroll)
@@ -66,7 +66,7 @@ export function SiteHeader() {
               className={cn(
                 "whitespace-nowrap transition-colors",
                 solid ? "hover:text-foreground" : "hover:text-white",
-                pathname === link.href && "font-medium text-foreground",
+                pathname === link.href && (solid ? "font-medium text-foreground" : "font-medium text-white"),
               )}
             >
               {link.label}
@@ -78,8 +78,8 @@ export function SiteHeader() {
           <a
             href="#contact"
             className={cn(
-              "hidden h-9 items-center rounded-full px-4 text-sm font-medium transition-opacity hover:opacity-90 sm:inline-flex",
-              solid ? "bg-primary text-primary-foreground" : "bg-white text-[#140f2e]",
+              "hidden h-9 items-center rounded px-4 text-sm font-medium transition-opacity hover:opacity-90 sm:inline-flex",
+              solid ? "bg-primary text-primary-foreground" : "bg-[#FFD23F] text-[#0F1A2E]",
             )}
           >
             Demander un devis

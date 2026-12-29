@@ -23,12 +23,11 @@ export function Careers() {
     <section id="recrutement" aria-labelledby="recrutement-title" className="border-t py-28">
       <div className="container-wide grid gap-16 lg:grid-cols-[1fr_1.15fr]">
         <div>
-          <p className="text-sm font-medium uppercase tracking-[0.2em] text-primary">Nous rejoindre</p>
           <h2
             id="recrutement-title"
             className="mt-4 text-balance font-serif text-5xl leading-[1.02] tracking-tight sm:text-6xl"
           >
-            Construisez l&apos;IA de demain <span className="italic text-primary">avec nous.</span>
+            Construisez l&apos;IA de demain avec nous.
           </h2>
           <p className="mt-6 max-w-xl text-pretty text-lg leading-relaxed text-muted-foreground">
             Nous recherchons des profils curieux et exigeants, prêts à mettre leur expertise au service de projets
@@ -82,12 +81,12 @@ export function Careers() {
             ))}
           </ul>
 
-          <div className="mt-3 rounded-2xl bg-gradient-to-br from-[#1d1a6b] via-[#3b1f8f] to-[#7a1fa2] p-6 text-white">
+          <div className="mt-3 rounded-2xl bg-[#0F1A2E] p-6 text-white">
             <p className="font-semibold">Aucune offre ne vous correspond ?</p>
             <p className="mt-1 text-sm text-white/70">Envoyez-nous une candidature spontanée, nous lisons tout.</p>
             <a
               href={applyHref("Candidature spontanée")}
-              className="mt-4 inline-flex h-10 items-center gap-2 rounded-full bg-white px-5 text-sm font-medium text-[#140f2e] transition-opacity hover:opacity-90"
+              className="mt-4 inline-flex h-10 items-center gap-2 rounded-full bg-white px-5 text-sm font-medium text-[#0F1A2E] transition-opacity hover:opacity-90"
             >
               Candidature spontanée
               <ArrowRight className="size-4" aria-hidden="true" />

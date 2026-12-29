@@ -19,11 +19,7 @@ export function LegalShell({
     <>
       <SiteHeader />
       <main id="contenu">
-        <section className="relative isolate overflow-hidden bg-[#0b0a1a] text-white">
-          <div
-            aria-hidden="true"
-            className="absolute inset-0 -z-10 bg-[linear-gradient(to_right,rgba(255,255,255,0.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.05)_1px,transparent_1px)] bg-[size:72px_72px] [mask-image:radial-gradient(ellipse_at_20%_40%,black_10%,transparent_65%)]"
-          />
+        <section className="relative isolate overflow-hidden bg-[#0F1A2E] text-white">
           <div className="container-wide pb-14 pt-32 lg:pb-20 lg:pt-40">
             <nav aria-label="Fil d'Ariane">
               <ol className="flex items-center gap-1.5 text-sm text-white/70">

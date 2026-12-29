@@ -12,17 +12,9 @@ export default function CareersPage() {
     <PageShell
       title="Nous rejoindre"
       hero={{
-        eyebrow: "Carrières",
-        heading: (
-          <>
-            {"Faites grandir votre "}
-            <span className="text-gradient italic">carrière</span>
-            {" dans l'IA."}
-          </>
-        ),
+        heading: "Venez construire des systèmes qui servent vraiment.",
         description:
           "Ingénieurs, data scientists, développeurs ou alternants : rejoignez une équipe passionnée qui livre des projets IA concrets pour des clients exigeants.",
-        image: "/images/careers-hero.png",
       }}
     >
       <Careers />
